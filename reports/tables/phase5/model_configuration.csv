@@ -1,0 +1,16 @@
+Parameter,Value
+Algorithm,XGBClassifier (XGBoost binary:logistic)
+Target_Definition,Profitable (Profit > 0 -> 1) vs Loss-making (Profit < 0 -> 0); Break-even (Profit == 0) excluded
+Target_Encoding,"0 = Loss-making, 1 = Profitable"
+Prediction_Timing_Assumption,"After order entry finalized, before dispatch or profit realization"
+Training_Period,"2011-2012 (19,709 rows)"
+Validation_Period,"2013 (13,606 rows)"
+Test_Period,"2014 (17,307 rows)"
+Selected_Raw_Features,"Sales, Quantity, Discount, Order Year, Order Month, Order Quarter, Category, Sub-Category, Segment, Country, Market, Region, Ship Mode, Order Priority"
+Excluded_Features,"Profit, Profit Margin, Shipping Cost, Ship Date, Order-to-Ship Days, Row ID, Order ID, Transaction Key, Customer ID, Customer Name, Product ID, Product Name, City, State, Postal Code"
+Encoding_Method,pandas.get_dummies aligned to training columns (198 features)
+Class_Weighting_Method,"Balanced sample weights from training labels only (w0=2.0066, w1=0.6659)"
+XGBoost_Parameters,"objective=binary:logistic, eval_metric=logloss, n_estimators=300, learning_rate=0.05, max_depth=5, subsample=0.8, colsample_bytree=0.8, tree_method=hist, random_state=42, importance_type=gain"
+Selected_Loss_Threshold,0.8 (selected by highest 2013 validation Loss F1-score)
+Random_Seed,42
+Evaluation_Date,2026-12-17

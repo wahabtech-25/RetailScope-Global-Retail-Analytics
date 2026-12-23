@@ -1,0 +1,13 @@
+metric,value
+file_path,data/raw/Global_Superstore2.csv
+file_size_bytes,12089916
+file_size_mb,11.5298
+file_sha256,f4653031058bce3c6c510e0d113144133b36f83fa9bf03c03d66cf6c0567b89c
+encoding_used,cp1252
+row_count,51290
+column_count,24
+memory_usage_bytes,55190521
+memory_usage_mb,52.6338
+schema_exact_match,True
+schema_set_match,True
+columns,"Row ID, Order ID, Order Date, Ship Date, Ship Mode, Customer ID, Customer Name, Segment, City, State, Country, Postal Code, Market, Region, Product ID, Category, Sub-Category, Product Name, Sales, Quantity, Discount, Profit, Shipping Cost, Order Priority"

@@ -1,0 +1,62 @@
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Build and packaging artifacts
+build/
+dist/
+*.egg-info/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary and log files
+*.log
+*.tmp
+*.temp
+
+# Sensitive files and credentials
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+**/.streamlit/secrets.toml
+
+# Source and processed datasets
+data/raw/
+data/processed/
+
+# Power BI data exports
+data/exports/power_bi/
+
+# Keep embedded business data and row-level predictions private for now
+/RetailScope.pbix
+/reports/tables/phase5/test_predictions.csv
+
+# Exclude row-level examples and unusual transaction records
+/reports/tables/order_id_collision_examples.csv
+/reports/tables/phase4/q15_unusual_discount_records.csv
+/reports/tables/phase4/q15_unusual_dispatch_records.csv
+/reports/tables/phase4/q15_unusual_shipping_cost_records.csv

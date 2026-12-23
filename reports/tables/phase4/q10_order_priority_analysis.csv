@@ -1,0 +1,5 @@
+Order_Priority,Distinct_Transactions,Avg_Dispatch_Days,Median_Dispatch_Days,Min_Dispatch_Days,Max_Dispatch_Days
+Critical,1973,1.8210846426761278,2.0,0,3
+High,7830,3.0818646232439337,4.0,0,5
+Medium,14736,4.515268729641694,5.0,0,7
+Low,1215,6.496296296296296,6.0,6,7

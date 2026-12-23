@@ -1,0 +1,30 @@
+Feature Name,Feature Type,Selected or Excluded,Prediction-Time Availability,Reason
+Sales,Numerical,Selected,Available at order entry,Quoted transaction line revenue before profit outcome
+Quantity,Numerical,Selected,Available at order entry,Ordered unit count known at order placement
+Discount,Numerical,Selected,Available at order entry,Applied discount rate known at order placement
+Order Year,Numerical (Derived),Selected,Available at order entry,Calendar year extracted from Order Date
+Order Month,Numerical (Derived),Selected,Available at order entry,Calendar month extracted from Order Date
+Order Quarter,Numerical (Derived),Selected,Available at order entry,Calendar quarter extracted from Order Date
+Category,Categorical,Selected,Available at order entry,Product category known at order entry
+Sub-Category,Categorical,Selected,Available at order entry,Product sub-category known at order entry
+Segment,Categorical,Selected,Available at order entry,Customer segment known at order entry
+Country,Categorical,Selected,Available at order entry,Destination country known at order entry
+Market,Categorical,Selected,Available at order entry,Business market known at order entry
+Region,Categorical,Selected,Available at order entry,Geographic region known at order entry
+Ship Mode,Categorical,Selected,Assumed available at order entry,Customer chooses shipping tier when placing order
+Order Priority,Categorical,Selected,Assumed available at order entry,Priority level assigned at order placement
+Profit,Numerical,Excluded,Unavailable (Outcome),Direct target leakage; Profit defines the target label
+Profit Margin,Numerical (Derived),Excluded,Unavailable (Outcome),Calculated directly from Profit; severe target leakage
+Shipping Cost,Numerical,Excluded,Uncertain / Post-order,Actual freight charge may only be finalized after order processing
+Ship Date,Date,Excluded,Unavailable (Post-dispatch),Dispatch date occurs after order entry
+Order-to-Ship Days,Numerical (Derived),Excluded,Unavailable (Post-dispatch),Depends on future Ship Date
+Row ID,Identifier,Excluded,System ID,"Unique row identifier; causes memorization, not generalization"
+Order ID,Identifier,Excluded,System ID,Order identifier; excluded from model inputs
+Transaction Key,Identifier (Derived),Excluded,Analytical ID,Used only to verify split isolation and trace predictions
+Customer ID,Identifier,Excluded,High-cardinality ID,Identifier causes customer memorization
+Customer Name,Identifier/Text,Excluded,High-cardinality text,Personal name identifier; not generalizable
+Product ID,Identifier,Excluded,High-cardinality ID,Colliding SKU identifier across catalogs (Phase 2 finding)
+Product Name,Identifier/Text,Excluded,High-cardinality text,"3,788 unique names; avoided in favor of Category/Sub-Category"
+City,Geography (High-card),Excluded,Available,"Very high cardinality; Country, Region, and Market capture geography cleanly"
+State,Geography (High-card),Excluded,Available,Very high cardinality across global markets
+Postal Code,Geography,Excluded,Missing 80.51% (non-US),Missing for all non-US orders

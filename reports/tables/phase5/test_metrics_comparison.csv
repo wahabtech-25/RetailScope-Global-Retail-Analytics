@@ -1,0 +1,3 @@
+Setting,Loss_Threshold,Accuracy,Balanced_Accuracy,Loss_Precision,Loss_Recall,Loss_F1_Score,Profitable_Precision,Profitable_Recall,ROC_AUC_Loss_Positive,PR_AUC_Loss_Positive
+Default Threshold (0.50),0.5,0.9076,0.9131,0.7578,0.9241,0.8328,0.9729,0.902,0.9792,0.9438
+Selected Validation Threshold (0.8),0.8,0.9298,0.8858,0.9089,0.7982,0.8499,0.9357,0.9735,0.9792,0.9438

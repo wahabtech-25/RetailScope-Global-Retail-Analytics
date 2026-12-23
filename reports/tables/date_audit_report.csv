@@ -1,0 +1,22 @@
+section,metric,value
+Order Date,min_date,2011-01-01
+Order Date,max_date,2014-12-31
+Order Date,missing_count,0
+Order Date,invalid_unparseable_count_dmy,0
+Ship Date,min_date,2011-01-03
+Ship Date,max_date,2015-01-07
+Ship Date,missing_count,0
+Ship Date,invalid_unparseable_count_dmy,0
+Logical Ordering,ship_before_order_count,0
+Logical Ordering,min_dispatch_days,0
+Logical Ordering,median_dispatch_days,4.0
+Logical Ordering,max_dispatch_days,7
+Year Distribution (Order Date),year_2011_rows,8998
+Year Distribution (Order Date),year_2012_rows,10962
+Year Distribution (Order Date),year_2013_rows,13799
+Year Distribution (Order Date),year_2014_rows,17531
+Year Distribution (Ship Date),year_2011_rows,8829
+Year Distribution (Ship Date),year_2012_rows,10974
+Year Distribution (Ship Date),year_2013_rows,13772
+Year Distribution (Ship Date),year_2014_rows,17429
+Year Distribution (Ship Date),year_2015_rows,286

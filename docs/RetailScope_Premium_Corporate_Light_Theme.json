@@ -1,0 +1,25 @@
+{
+  "name": "RetailScope Premium Corporate Light",
+  "dataColors": [
+    "#2949C7",
+    "#805AD5",
+    "#E7A928",
+    "#16866A",
+    "#D95757",
+    "#4D78A8",
+    "#9B8BC7",
+    "#79A99A",
+    "#D6A85C",
+    "#8293AA"
+  ],
+  "background": "#F5F7FC",
+  "foreground": "#192A56",
+  "tableAccent": "#2949C7",
+  "good": "#16866A",
+  "neutral": "#E7A928",
+  "bad": "#D95757",
+  "maximum": "#2949C7",
+  "center": "#805AD5",
+  "minimum": "#F5F7FC",
+  "null": "#E5EAF2"
+}

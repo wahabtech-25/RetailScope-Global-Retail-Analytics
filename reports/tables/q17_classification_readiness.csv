@@ -1,0 +1,6 @@
+Item,Count,Share_of_All_Pct,Share_of_Binary_Pct,Note
+Total Cleaned Order Lines,51290,100.0,N/A,All rows preserved
+Profitable (Target = 1),38078,74.24,75.22,Profit > 0
+Loss-making (Target = 0),12544,24.46,24.78,Profit < 0
+Break-even (Excluded from Binary Training),668,1.3,Excluded,"Profit == 0 preserved in dataset, excluded from binary training"
+Proposed Binary Training Population,50622,98.7,100.0,Class ratio ~ 3.04:1 (Profitable:Loss-making)

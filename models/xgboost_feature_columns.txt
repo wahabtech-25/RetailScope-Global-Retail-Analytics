@@ -1,0 +1,198 @@
+Sales
+Quantity
+Discount
+Order Year
+Order Month
+Order Quarter
+Category_Furniture
+Category_Office Supplies
+Category_Technology
+Sub-Category_Accessories
+Sub-Category_Appliances
+Sub-Category_Art
+Sub-Category_Binders
+Sub-Category_Bookcases
+Sub-Category_Chairs
+Sub-Category_Copiers
+Sub-Category_Envelopes
+Sub-Category_Fasteners
+Sub-Category_Furnishings
+Sub-Category_Labels
+Sub-Category_Machines
+Sub-Category_Paper
+Sub-Category_Phones
+Sub-Category_Storage
+Sub-Category_Supplies
+Sub-Category_Tables
+Segment_Consumer
+Segment_Corporate
+Segment_Home Office
+Country_Afghanistan
+Country_Albania
+Country_Algeria
+Country_Angola
+Country_Argentina
+Country_Armenia
+Country_Australia
+Country_Austria
+Country_Azerbaijan
+Country_Bangladesh
+Country_Barbados
+Country_Belarus
+Country_Belgium
+Country_Benin
+Country_Bolivia
+Country_Bosnia and Herzegovina
+Country_Brazil
+Country_Bulgaria
+Country_Burundi
+Country_Cambodia
+Country_Cameroon
+Country_Canada
+Country_Central African Republic
+Country_Chile
+Country_China
+Country_Colombia
+Country_Cote d'Ivoire
+Country_Croatia
+Country_Cuba
+Country_Czech Republic
+Country_Democratic Republic of the Congo
+Country_Denmark
+Country_Djibouti
+Country_Dominican Republic
+Country_Ecuador
+Country_Egypt
+Country_El Salvador
+Country_Estonia
+Country_Ethiopia
+Country_Finland
+Country_France
+Country_Gabon
+Country_Georgia
+Country_Germany
+Country_Ghana
+Country_Guadeloupe
+Country_Guatemala
+Country_Guinea
+Country_Guinea-Bissau
+Country_Haiti
+Country_Honduras
+Country_Hong Kong
+Country_Hungary
+Country_India
+Country_Indonesia
+Country_Iran
+Country_Iraq
+Country_Ireland
+Country_Israel
+Country_Italy
+Country_Jamaica
+Country_Japan
+Country_Jordan
+Country_Kazakhstan
+Country_Kenya
+Country_Kyrgyzstan
+Country_Lebanon
+Country_Lesotho
+Country_Liberia
+Country_Libya
+Country_Lithuania
+Country_Macedonia
+Country_Madagascar
+Country_Malaysia
+Country_Mali
+Country_Martinique
+Country_Mauritania
+Country_Mexico
+Country_Moldova
+Country_Mongolia
+Country_Morocco
+Country_Mozambique
+Country_Myanmar (Burma)
+Country_Namibia
+Country_Nepal
+Country_Netherlands
+Country_New Zealand
+Country_Nicaragua
+Country_Niger
+Country_Nigeria
+Country_Norway
+Country_Pakistan
+Country_Panama
+Country_Papua New Guinea
+Country_Paraguay
+Country_Peru
+Country_Philippines
+Country_Poland
+Country_Portugal
+Country_Qatar
+Country_Republic of the Congo
+Country_Romania
+Country_Russia
+Country_Rwanda
+Country_Saudi Arabia
+Country_Senegal
+Country_Sierra Leone
+Country_Singapore
+Country_Slovakia
+Country_Somalia
+Country_South Africa
+Country_South Korea
+Country_South Sudan
+Country_Spain
+Country_Sri Lanka
+Country_Sudan
+Country_Swaziland
+Country_Sweden
+Country_Switzerland
+Country_Syria
+Country_Taiwan
+Country_Tajikistan
+Country_Tanzania
+Country_Thailand
+Country_Togo
+Country_Trinidad and Tobago
+Country_Tunisia
+Country_Turkey
+Country_Turkmenistan
+Country_Uganda
+Country_Ukraine
+Country_United Arab Emirates
+Country_United Kingdom
+Country_United States
+Country_Uruguay
+Country_Uzbekistan
+Country_Venezuela
+Country_Vietnam
+Country_Yemen
+Country_Zambia
+Country_Zimbabwe
+Market_APAC
+Market_Africa
+Market_Canada
+Market_EMEA
+Market_EU
+Market_LATAM
+Market_US
+Region_Africa
+Region_Canada
+Region_Caribbean
+Region_Central
+Region_Central Asia
+Region_EMEA
+Region_East
+Region_North
+Region_North Asia
+Region_Oceania
+Region_South
+Region_Southeast Asia
+Region_West
+Ship Mode_First Class
+Ship Mode_Same Day
+Ship Mode_Second Class
+Ship Mode_Standard Class
+Order Priority_Critical
+Order Priority_High
+Order Priority_Low
+Order Priority_Medium

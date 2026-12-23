@@ -1,0 +1,31 @@
+grouping_method,ranking_metric,rank,product_key,sales,quantity
+Product ID,Top 5 Sales,1,TEC-CO-10004722,61599.82,20
+Product ID,Top 5 Sales,2,TEC-PH-10004664,30041.55,52
+Product ID,Top 5 Sales,3,OFF-BI-10003527,27453.38,31
+Product ID,Top 5 Sales,4,TEC-MA-10002412,22638.48,6
+Product ID,Top 5 Sales,5,TEC-PH-10004823,22262.1,39
+Product ID,Top 5 Quantity,1,OFF-AR-10003651,2880.13,163
+Product ID,Top 5 Quantity,2,OFF-BI-10002799,984.01,130
+Product ID,Top 5 Quantity,3,OFF-AR-10003829,1728.12,117
+Product ID,Top 5 Quantity,4,OFF-BI-10001808,4346.37,112
+Product ID,Top 5 Quantity,5,OFF-BI-10003708,1186.43,111
+Product Name,Top 5 Sales,1,"Apple Smart Phone, Full Size",86935.78,171
+Product Name,Top 5 Sales,2,"Cisco Smart Phone, Full Size",76441.53,139
+Product Name,Top 5 Sales,3,"Motorola Smart Phone, Full Size",73156.3,134
+Product Name,Top 5 Sales,4,"Nokia Smart Phone, Full Size",71904.56,147
+Product Name,Top 5 Sales,5,Canon imageCLASS 2200 Advanced Copier,61599.82,20
+Product Name,Top 5 Quantity,1,Staples,7008.2,876
+Product Name,Top 5 Quantity,2,"Cardinal Index Tab, Clear",1922.83,337
+Product Name,Top 5 Quantity,3,"Eldon File Cart, Single Width",34387.73,321
+Product Name,Top 5 Quantity,4,"Rogers File Cart, Single Width",29466.31,262
+Product Name,Top 5 Quantity,5,"Sanford Pencil Sharpener, Water Color",5581.97,259
+Product ID + Product Name,Top 5 Sales,1,TEC-CO-10004722 | Canon imageCLASS 2200 Advanced Copier,61599.82,20
+Product ID + Product Name,Top 5 Sales,2,"TEC-PH-10004664 | Nokia Smart Phone, with Caller ID",30041.55,52
+Product ID + Product Name,Top 5 Sales,3,OFF-BI-10003527 | Fellowes PB500 Electric Punch Plastic Comb Binding Machine with Manual Bind,27453.38,31
+Product ID + Product Name,Top 5 Sales,4,TEC-MA-10002412 | Cisco TelePresence System EX90 Videoconferencing Unit,22638.48,6
+Product ID + Product Name,Top 5 Sales,5,"TEC-PH-10004823 | Nokia Smart Phone, Full Size",22262.1,39
+Product ID + Product Name,Top 5 Quantity,1,"OFF-AR-10000110 | Binney & Smith Sketch Pad, Blue",3900.14,97
+Product ID + Product Name,Top 5 Quantity,2,"OFF-AR-10003651 | Sanford Pencil Sharpener, Easy-Erase",2289.11,93
+Product ID + Product Name,Top 5 Quantity,3,"OFF-ST-10004377 | Rogers File Cart, Single Width",10409.81,89
+Product ID + Product Name,Top 5 Quantity,4,"OFF-AR-10004519 | Boston Canvas, Fluorescent",4309.65,86
+Product ID + Product Name,Top 5 Quantity,5,"OFF-AR-10003066 | Sanford Markers, Water Color",2185.76,84

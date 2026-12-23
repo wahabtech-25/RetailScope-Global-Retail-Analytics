@@ -1,0 +1,5 @@
+Ship_Mode,Distinct_Transactions,Avg_Dispatch_Days,Median_Dispatch_Days,Min_Dispatch_Days,Max_Dispatch_Days,Avg_Shipping_Cost
+Same Day,1349,0.04225352112676056,0.0,0,1,85.97039288361749
+First Class,3847,2.189238367559137,2.0,1,3,80.0892253704185
+Second Class,5146,3.2199766809172172,3.0,2,5,61.040151574038084
+Standard Class,15412,5.002919802751103,5.0,4,7,39.880012976901114

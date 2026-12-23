@@ -1,0 +1,199 @@
+column_name,value,count,percentage,has_leading_trailing_whitespace
+Ship Mode,Standard Class,30775,60.0019,False
+Ship Mode,Second Class,10309,20.0994,False
+Ship Mode,First Class,7505,14.6325,False
+Ship Mode,Same Day,2701,5.2661,False
+Segment,Consumer,26518,51.7021,False
+Segment,Corporate,15429,30.0819,False
+Segment,Home Office,9343,18.216,False
+Country,United States,9994,19.4853,False
+Country,Australia,2837,5.5313,False
+Country,France,2827,5.5118,False
+Country,Mexico,2644,5.155,False
+Country,Germany,2065,4.0261,False
+Country,China,1880,3.6654,False
+Country,United Kingdom,1633,3.1839,False
+Country,Brazil,1599,3.1176,False
+Country,India,1555,3.0318,False
+Country,Indonesia,1390,2.7101,False
+Country,Turkey,1378,2.6867,False
+Country,Italy,1108,2.1603,False
+Country,Nigeria,905,1.7645,False
+Country,Spain,859,1.6748,False
+Country,Dominican Republic,742,1.4467,False
+Country,El Salvador,736,1.435,False
+Country,Cuba,724,1.4116,False
+Country,Honduras,713,1.3901,False
+Country,Philippines,681,1.3277,False
+Country,New Zealand,628,1.2244,False
+Country,Nicaragua,614,1.1971,False
+Country,Iran,607,1.1835,False
+Country,Guatemala,521,1.0158,False
+Country,Egypt,487,0.9495,False
+Country,South Africa,461,0.8988,False
+Country,Morocco,451,0.8793,False
+Country,Netherlands,435,0.8481,False
+Country,Argentina,390,0.7604,False
+Country,Iraq,388,0.7565,False
+Country,Panama,388,0.7565,False
+Country,Canada,384,0.7487,False
+Country,Russia,384,0.7487,False
+Country,Ukraine,381,0.7428,False
+Country,Democratic Republic of the Congo,379,0.7389,False
+Country,Saudi Arabia,361,0.7038,False
+Country,Colombia,360,0.7019,False
+Country,Austria,331,0.6453,False
+Country,Thailand,295,0.5752,False
+Country,Vietnam,265,0.5167,False
+Country,Poland,252,0.4913,False
+Country,Japan,250,0.4874,False
+Country,Pakistan,249,0.4855,False
+Country,Sweden,203,0.3958,False
+Country,Algeria,196,0.3821,False
+Country,Venezuela,194,0.3782,False
+Country,Malaysia,176,0.3431,False
+Country,Romania,173,0.3373,False
+Country,South Korea,172,0.3353,False
+Country,Bangladesh,163,0.3178,False
+Country,Peru,162,0.3159,False
+Country,Tanzania,148,0.2886,False
+Country,Belgium,147,0.2866,False
+Country,Chile,143,0.2788,False
+Country,Singapore,141,0.2749,False
+Country,Myanmar (Burma),136,0.2652,False
+Country,Angola,122,0.2379,False
+Country,Senegal,112,0.2184,False
+Country,Cameroon,110,0.2145,False
+Country,Cote d'Ivoire,109,0.2125,False
+Country,Ireland,106,0.2067,False
+Country,Haiti,104,0.2028,False
+Country,Israel,103,0.2008,False
+Country,Ghana,102,0.1989,False
+Country,Zambia,102,0.1989,False
+Country,Kazakhstan,101,0.1969,False
+Country,Kenya,98,0.1911,False
+Country,Mozambique,94,0.1833,False
+Country,Sudan,92,0.1794,False
+Country,Belarus,80,0.156,False
+Country,Zimbabwe,80,0.156,False
+Country,Switzerland,78,0.1521,False
+Country,Bulgaria,75,0.1462,False
+Country,Czech Republic,71,0.1384,False
+Country,Portugal,70,0.1365,False
+Country,Norway,70,0.1365,False
+Country,Hungary,66,0.1287,False
+Country,Denmark,65,0.1267,False
+Country,Finland,64,0.1248,False
+Country,Ecuador,56,0.1092,False
+Country,Madagascar,56,0.1092,False
+Country,Afghanistan,55,0.1072,False
+Country,Somalia,52,0.1014,False
+Country,Lithuania,50,0.0975,False
+Country,Bolivia,48,0.0936,False
+Country,Uzbekistan,48,0.0936,False
+Country,Cambodia,45,0.0877,False
+Country,Togo,44,0.0858,False
+Country,Mali,43,0.0838,False
+Country,Niger,43,0.0838,False
+Country,Jordan,42,0.0819,False
+Country,Kyrgyzstan,40,0.078,False
+Country,Libya,39,0.076,False
+Country,Moldova,39,0.076,False
+Country,Mongolia,37,0.0721,False
+Country,Uganda,37,0.0721,False
+Country,Rwanda,36,0.0702,False
+Country,Benin,35,0.0682,False
+Country,Georgia,33,0.0643,False
+Country,Croatia,32,0.0624,False
+Country,Jamaica,31,0.0604,False
+Country,Trinidad and Tobago,30,0.0585,False
+Country,Yemen,30,0.0585,False
+Country,Azerbaijan,29,0.0565,False
+Country,Syria,29,0.0565,False
+Country,Barbados,26,0.0507,False
+Country,Martinique,25,0.0487,False
+Country,Turkmenistan,25,0.0487,False
+Country,Uruguay,24,0.0468,False
+Country,Papua New Guinea,22,0.0429,False
+Country,Hong Kong,21,0.0409,False
+Country,Nepal,19,0.037,False
+Country,Guinea,18,0.0351,False
+Country,Bosnia and Herzegovina,17,0.0331,False
+Country,Albania,16,0.0312,False
+Country,Qatar,16,0.0312,False
+Country,Liberia,15,0.0292,False
+Country,Sierra Leone,15,0.0292,False
+Country,Taiwan,14,0.0273,False
+Country,Gabon,14,0.0273,False
+Country,United Arab Emirates,14,0.0273,False
+Country,Estonia,13,0.0253,False
+Country,Tunisia,13,0.0253,False
+Country,Paraguay,12,0.0234,False
+Country,Lebanon,12,0.0234,False
+Country,Djibouti,12,0.0234,False
+Country,Mauritania,10,0.0195,False
+Country,Namibia,9,0.0175,False
+Country,Guinea-Bissau,9,0.0175,False
+Country,Guadeloupe,8,0.0156,False
+Country,Slovakia,8,0.0156,False
+Country,Central African Republic,7,0.0136,False
+Country,Ethiopia,7,0.0136,False
+Country,Sri Lanka,7,0.0136,False
+Country,Lesotho,6,0.0117,False
+Country,Republic of the Congo,6,0.0117,False
+Country,Montenegro,4,0.0078,False
+Country,Macedonia,4,0.0078,False
+Country,Slovenia,3,0.0058,False
+Country,Tajikistan,3,0.0058,False
+Country,Equatorial Guinea,3,0.0058,False
+Country,Armenia,3,0.0058,False
+Country,Chad,2,0.0039,False
+Country,South Sudan,2,0.0039,False
+Country,Bahrain,2,0.0039,False
+Country,Swaziland,2,0.0039,False
+Country,Burundi,2,0.0039,False
+Country,Eritrea,2,0.0039,False
+Market,APAC,11002,21.4506,False
+Market,LATAM,10294,20.0702,False
+Market,EU,10000,19.497,False
+Market,US,9994,19.4853,False
+Market,EMEA,5029,9.805,False
+Market,Africa,4587,8.9433,False
+Market,Canada,384,0.7487,False
+Region,Central,11117,21.6748,False
+Region,South,6645,12.9557,False
+Region,EMEA,5029,9.805,False
+Region,North,4785,9.3293,False
+Region,Africa,4587,8.9433,False
+Region,Oceania,3487,6.7986,False
+Region,West,3203,6.2449,False
+Region,Southeast Asia,3129,6.1006,False
+Region,East,2848,5.5527,False
+Region,North Asia,2338,4.5584,False
+Region,Central Asia,2048,3.993,False
+Region,Caribbean,1690,3.295,False
+Region,Canada,384,0.7487,False
+Category,Office Supplies,31273,60.9729,False
+Category,Technology,10141,19.7719,False
+Category,Furniture,9876,19.2552,False
+Sub-Category,Binders,6152,11.9945,False
+Sub-Category,Storage,5059,9.8635,False
+Sub-Category,Art,4883,9.5204,False
+Sub-Category,Paper,3538,6.898,False
+Sub-Category,Chairs,3434,6.6953,False
+Sub-Category,Phones,3357,6.5451,False
+Sub-Category,Furnishings,3170,6.1805,False
+Sub-Category,Accessories,3075,5.9953,False
+Sub-Category,Labels,2606,5.0809,False
+Sub-Category,Envelopes,2435,4.7475,False
+Sub-Category,Supplies,2425,4.728,False
+Sub-Category,Fasteners,2420,4.7183,False
+Sub-Category,Bookcases,2411,4.7007,False
+Sub-Category,Copiers,2223,4.3342,False
+Sub-Category,Appliances,1755,3.4217,False
+Sub-Category,Machines,1486,2.8973,False
+Sub-Category,Tables,861,1.6787,False
+Order Priority,Medium,29433,57.3855,False
+Order Priority,High,15501,30.2223,False
+Order Priority,Critical,3932,7.6662,False
+Order Priority,Low,2424,4.7261,False

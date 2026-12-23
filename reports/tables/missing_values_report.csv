@@ -1,0 +1,25 @@
+column_name,dtype,total_rows,non_null_count,missing_count,missing_percentage,has_missing
+Row ID,int64,51290,51290,0,0.0,False
+Order ID,str,51290,51290,0,0.0,False
+Order Date,str,51290,51290,0,0.0,False
+Ship Date,str,51290,51290,0,0.0,False
+Ship Mode,str,51290,51290,0,0.0,False
+Customer ID,str,51290,51290,0,0.0,False
+Customer Name,str,51290,51290,0,0.0,False
+Segment,str,51290,51290,0,0.0,False
+City,str,51290,51290,0,0.0,False
+State,str,51290,51290,0,0.0,False
+Country,str,51290,51290,0,0.0,False
+Postal Code,float64,51290,9994,41296,80.5147,True
+Market,str,51290,51290,0,0.0,False
+Region,str,51290,51290,0,0.0,False
+Product ID,str,51290,51290,0,0.0,False
+Category,str,51290,51290,0,0.0,False
+Sub-Category,str,51290,51290,0,0.0,False
+Product Name,str,51290,51290,0,0.0,False
+Sales,float64,51290,51290,0,0.0,False
+Quantity,int64,51290,51290,0,0.0,False
+Discount,float64,51290,51290,0,0.0,False
+Profit,float64,51290,51290,0,0.0,False
+Shipping Cost,float64,51290,51290,0,0.0,False
+Order Priority,str,51290,51290,0,0.0,False

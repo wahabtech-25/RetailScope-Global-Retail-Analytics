@@ -1,0 +1,4 @@
+Split,Order_Years,Row_Count,Distinct_Transactions,Profitable_Count (1),Loss_Making_Count (0),Profitable_Pct,Loss_Making_Pct
+Train,2011-2012,19709,9934,14798,4911,75.08,24.92
+Validation,2013,13606,6839,10284,3322,75.58,24.42
+Test,2014,17307,8818,12996,4311,75.09,24.91

@@ -1,0 +1,11 @@
+Feature,Type,Available_at_Order_Time,Leakage_Risk,Decision
+Discount,Numeric,Yes,Low,Include
+Sales,Numeric,Yes (quoted/order price),Low,Include
+Quantity,Numeric,Yes,Low,Include
+Category / Sub-Category,Categorical,Yes,Low,Include
+Segment / Market / Region,Categorical,Yes,Low,Include
+Ship Mode / Order Priority,Categorical,Yes,Low,Include
+Order Date Derived (Month/Quarter/Year),Numeric/Cyclical,Yes,Low,Include (Month/Quarter)
+Shipping Cost,Numeric,Uncertain (post-dispatch),Moderate/Timing,Treat cautiously / ablate in Phase 5
+Order-to-Ship Days / Ship Date,Numeric/Date,No (post-dispatch),Post-event,Exclude at order entry
+Profit,Numeric,No (target source),Direct Target Leakage,Strictly Exclude

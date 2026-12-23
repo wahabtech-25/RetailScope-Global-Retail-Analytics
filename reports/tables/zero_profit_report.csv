@@ -1,0 +1,5 @@
+profit_category,record_count,percentage,classification_note
+Positive Profit (Profit > 0),38078,74.2406,Profitable transaction
+Negative Profit (Profit < 0),12544,24.457,Loss-making transaction
+Zero Profit (Profit == 0),668,1.3024,Break-even transaction (NOT classified as loss-making)
+Missing Profit,0,0.0,Missing value

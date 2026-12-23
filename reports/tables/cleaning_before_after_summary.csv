@@ -1,0 +1,15 @@
+check_item,before_raw,after_cleaned,status
+Row Count,51290,51290,Preserved
+Column Count,24,24,Preserved
+Distinct Row ID,51290,51290,Preserved
+File Encoding,cp1252,utf-8,Standardized
+Order Date Format / Dtype,DD-MM-YYYY (str),YYYY-MM-DD (datetime64 -> ISO CSV),Standardized
+Ship Date Format / Dtype,DD-MM-YYYY (str),YYYY-MM-DD (datetime64 -> ISO CSV),Standardized
+Postal Code Missing Count,41296,41296,Preserved
+Postal Code In-Memory Dtype,float64,Int64,Standardized (nullable Int64)
+Positive Profit Count,38078,38078,Preserved
+Negative Profit Count,12544,12544,Preserved
+Zero Profit Count,668,668,Preserved
+Zero Shipping Cost Count,2,2,Preserved
+2015 Ship Date Count,286,286,Preserved
+Raw CSV SHA-256 Unchanged,f4653031058bce3c6c510e0d113144133b36f83fa9bf03c03d66cf6c0567b89c,f4653031058bce3c6c510e0d113144133b36f83fa9bf03c03d66cf6c0567b89c,Verified Identical

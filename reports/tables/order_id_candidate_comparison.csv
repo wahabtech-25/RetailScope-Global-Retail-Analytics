@@ -1,0 +1,5 @@
+candidate_key,distinct_groups,groups_with_multiple_order_dates,groups_with_multiple_customer_ids,groups_with_multiple_markets,groups_with_multiple_countries,groups_with_multiple_segments
+Order ID,25035,659,659,37,58,419
+Order ID + Customer ID,25753,1,0,0,0,0
+Order ID + Customer ID + Order Date,25754,0,0,0,0,0
+Order ID + Customer ID + Order Date + Market,25754,0,0,0,0,0

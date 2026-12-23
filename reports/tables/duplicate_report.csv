@@ -1,0 +1,12 @@
+metric,count,notes
+total_rows,51290,Total order-line records in CSV
+exact_duplicate_rows,0,Rows identical across all 24 columns
+duplicate_rows_excluding_row_id,0,Rows identical across all columns except Row ID
+distinct_row_id_count,51290,Unique Row ID values
+duplicate_row_id_count,0,Repeated Row ID values
+distinct_order_id_count,25035,Unique Order IDs (true order count)
+repeated_order_id_row_count,26255,"Additional order lines sharing an existing Order ID (expected multi-line orders, NOT error duplicates)"
+single_line_order_count,12257,Distinct Order IDs with exactly 1 line item
+multi_line_order_count,12778,Distinct Order IDs with 2+ line items
+distinct_customer_id_count,1590,Unique Customer ID values
+distinct_product_id_count,10292,Unique Product ID values

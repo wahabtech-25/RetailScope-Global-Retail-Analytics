@@ -1,0 +1,8 @@
+# RetailScope minimal dependencies
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+xgboost
+jupyter

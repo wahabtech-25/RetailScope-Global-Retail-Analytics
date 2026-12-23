@@ -1,0 +1,18 @@
+Category,Sub-Category,Total_Sales,Total_Profit,Profit Margin (%),Profitability Group
+Technology,Phones,1706824.1392,216717.0058,12.697090509955919,High Sales - High Profit
+Technology,Copiers,1509436.27328,258567.54818,17.13007383995971,High Sales - High Profit
+Furniture,Chairs,1501681.7642,140396.2675,9.349268989411623,High Sales - High Profit
+Furniture,Bookcases,1466572.2418,161924.4195,11.04101215643232,High Sales - High Profit
+Office Supplies,Storage,1127085.8614,108461.4898,9.623178988801747,High Sales - High Profit
+Office Supplies,Appliances,1011064.305,141680.5894,14.013014671702804,High Sales - High Profit
+Technology,Accessories,749237.0185,129626.3062,17.301108060506223,High Sales - High Profit
+Technology,Machines,779060.0671,58867.873,7.55626882778523,High Sales - Low Profit
+Furniture,Tables,757041.9244,-64083.3887,-8.464972233973677,High Sales - Low Profit
+Office Supplies,Binders,461911.5057,72449.846,15.684789208748217,Low Sales - High Profit
+Office Supplies,Paper,244291.7194,59207.6827,24.236467304507414,Low Sales - High Profit
+Furniture,Furnishings,385578.2559,46967.4255,12.181035828996809,Low Sales - Low Profit
+Office Supplies,Art,372091.9659,57953.9109,15.575157813424855,Low Sales - Low Profit
+Office Supplies,Supplies,243074.2206,22583.2631,9.290686212736128,Low Sales - Low Profit
+Office Supplies,Envelopes,170904.3016,29601.1163,17.32028744910187,Low Sales - Low Profit
+Office Supplies,Fasteners,83242.3159,11525.4241,13.845631245826498,Low Sales - Low Profit
+Office Supplies,Labels,73404.03,15010.512,20.449166074396736,Low Sales - Low Profit

@@ -1,0 +1,18 @@
+Metric,Value
+Total Rows (Order Lines),51290
+Total Columns (Original Schema),24
+Distinct Customers (Customer ID),1590
+Distinct Raw Order IDs,25035
+Distinct Transactions (Transaction Key),25754
+Distinct Product IDs,10292
+Distinct Product Names,3788
+Distinct Product Groups (Name + Category + Sub-Category),3797
+Distinct Countries,147
+Distinct Markets,7
+Distinct Regions,13
+Distinct Categories,3
+Distinct Sub-Categories,17
+Order Date Minimum,2011-01-01
+Order Date Maximum,2014-12-31
+Ship Date Minimum,2011-01-03
+Ship Date Maximum,2015-01-07
